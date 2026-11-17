@@ -56,6 +56,10 @@ Skipped
 
 3. The chase method should set the target and speed for the bats while the stop method sets the speek equal to 0.
 
+## W8
+
+1. The thing that was wrong was that Vector3.up was in global instead of local, causing the muskrat to go in the "global" forward instead of the forward of the muskrat.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
