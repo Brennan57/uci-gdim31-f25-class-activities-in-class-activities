@@ -60,6 +60,10 @@ Skipped
 
 1. The thing that was wrong was that Vector3.up was in global instead of local, causing the muskrat to go in the "global" forward instead of the forward of the muskrat.
 
+## W10
+<img width="960" height="720" alt="W9 Group Devlog" src="https://github.com/user-attachments/assets/f11f9d21-fbf5-4494-9bbc-9c5205516b4f" />
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
